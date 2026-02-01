@@ -1,0 +1,19 @@
+/* Simple fix for full width */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Make sure everything uses full width */
+.app-main, .task-manager, .task-form-card, .task-list {
+  width: 100% !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+}
